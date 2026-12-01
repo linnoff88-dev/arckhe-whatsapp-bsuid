@@ -1,28 +1,24 @@
-﻿# WhatsApp Username & BSUID â€” Curso ARCKHÉ AI
+[![arckhe-whatsapp-bsuid — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-whatsapp-bsuid/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# WhatsApp Username & BSUID — Curso ARCKHÉ AI
 
 Curso aberto e gratuito sobre **Username pessoal do WhatsApp** e **Business-Scoped User ID (BSUID)**.
 
-ðŸ”— **Acesse:** https://linnoff88-dev.github.io/arckhe-/
+🔗 **Acesse:** https://linnoff88-dev.github.io/arckhe-whatsapp-bsuid/
 
 ## Estrutura
 
-- **Trilha 1 â€” Fundamentos** (~1h30): o que e Username, o que e BSUID, padroes da industria
-- **Trilha 2 â€” Para Pessoas** (~1h30): escolher, criar, ativar e proteger seu @ pessoal
-- **Trilha 3 â€” Para Empresas** (~2h): BSUID na pratica, Cloud API, CRM e conformidade
+- **Trilha 1 — Fundamentos** (~1h30): o que e Username, o que e BSUID, padroes da industria
+- **Trilha 2 — Para Pessoas** (~1h30): escolher, criar, ativar e proteger seu @ pessoal
+- **Trilha 3 — Para Empresas** (~2h): BSUID na pratica, Cloud API, CRM e conformidade
 
 ## Fontes
 
-- WhatsApp Help Center â€” https://faq.whatsapp.com/
-- WhatsApp Cloud API Docs â€” https://developers.facebook.com/docs/whatsapp/cloud-api
-- Meta Newsroom â€” https://about.fb.com/news/
-- WABetaInfo â€” https://wabetainfo.com/
-- WhatsApp Legal â€” https://www.whatsapp.com/legal/
+- WhatsApp Help Center — https://faq.whatsapp.com/
+- WhatsApp Cloud API Docs — https://developers.facebook.com/docs/whatsapp/cloud-api
+- Meta Newsroom — https://about.fb.com/news/
+- WABetaInfo — https://wabetainfo.com/
+- WhatsApp Legal — https://www.whatsapp.com/legal/
 
 ## Formato
 
@@ -31,10 +27,3 @@ Paginas estaticas em HTML + Tailwind CDN, no formato de curso do ARCKHÉ AI. Dar
 ## Licenca
 
 Conteudo educacional. WhatsApp e Meta sao marcas da Meta Platforms, Inc.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
